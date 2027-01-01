@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "apkUrl": "https://github.com/jitendrasingh202006-crypto/snap-pdf-updates/releases/download/v1.0/app-release.apk",
   "message": "नया अपडेट (v1.1) उपलब्ध है! नई खूबियों के लिए अभी अपडेट करें।"
 }
